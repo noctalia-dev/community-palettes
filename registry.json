@@ -3002,6 +3002,46 @@
       }
     },
     {
+      "name": "Loam Hard",
+      "path": "Loam Hard",
+      "dark": {
+        "mPrimary": "#e08a45",
+        "mOnPrimary": "#14100c",
+        "mSecondary": "#9aa84f",
+        "mOnSecondary": "#14100c",
+        "mTertiary": "#7b9a9c",
+        "mOnTertiary": "#14100c",
+        "mError": "#d2654b",
+        "mOnError": "#14100c",
+        "mSurface": "#14100c",
+        "mOnSurface": "#fff4dc",
+        "mSurfaceVariant": "#211a14",
+        "mOnSurfaceVariant": "#d4bf98",
+        "mOutline": "#6b5640",
+        "mShadow": "#000000",
+        "mHover": "#e08a45",
+        "mOnHover": "#14100c"
+      },
+      "light": {
+        "mPrimary": "#98501a",
+        "mOnPrimary": "#fbf4e4",
+        "mSecondary": "#4e5a16",
+        "mOnSecondary": "#fbf4e4",
+        "mTertiary": "#34595b",
+        "mOnTertiary": "#fbf4e4",
+        "mError": "#963020",
+        "mOnError": "#fbf4e4",
+        "mSurface": "#fbf4e4",
+        "mOnSurface": "#1a120b",
+        "mSurfaceVariant": "#f3e7cf",
+        "mOnSurfaceVariant": "#473424",
+        "mOutline": "#bca070",
+        "mShadow": "#000000",
+        "mHover": "#98501a",
+        "mOnHover": "#fbf4e4"
+      }
+    },
+    {
       "name": "Macaron",
       "path": "Macaron",
       "dark": {
