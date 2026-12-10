@@ -2162,6 +2162,46 @@
       }
     },
     {
+      "name": "Gnome",
+      "path": "Gnome",
+      "dark": {
+        "mPrimary": "#3584e4",
+        "mOnPrimary": "#ffffff",
+        "mSecondary": "#81d0ff",
+        "mOnSecondary": "#222226",
+        "mTertiary": "#1a5fb4",
+        "mOnTertiary": "#ffffff",
+        "mError": "#c01c28",
+        "mOnError": "#ffffff",
+        "mSurface": "#222226",
+        "mOnSurface": "#ffffff",
+        "mSurfaceVariant": "#36363a",
+        "mOnSurfaceVariant": "#9c9c9d",
+        "mOutline": "#434347",
+        "mShadow": "#000000",
+        "mHover": "#4990e7",
+        "mOnHover": "#ffffff"
+      },
+      "light": {
+        "mPrimary": "#3584e4",
+        "mOnPrimary": "#ffffff",
+        "mSecondary": "#0461be",
+        "mOnSecondary": "#ffffff",
+        "mTertiary": "#1a5fb4",
+        "mOnTertiary": "#ffffff",
+        "mError": "#e01b24",
+        "mOnError": "#ffffff",
+        "mSurface": "#fafafb",
+        "mOnSurface": "#323237",
+        "mSurfaceVariant": "#ffffff",
+        "mOnSurfaceVariant": "#8c8c8f",
+        "mOutline": "#dcdce0",
+        "mShadow": "#000000",
+        "mHover": "#4990e7",
+        "mOnHover": "#ffffff"
+      }
+    },
+    {
       "name": "Gruber Darker",
       "path": "Gruber Darker",
       "dark": {
