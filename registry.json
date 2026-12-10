@@ -343,21 +343,21 @@
         "mOnHover": "#2a1f1d"
       },
       "light": {
-        "mPrimary": "#427b58",
+        "mPrimary": "#144212",
         "mOnPrimary": "#fff9d5",
-        "mSecondary": "#b57614",
+        "mSecondary": "#2f33ab",
         "mOnSecondary": "#fff9d5",
-        "mTertiary": "#976678",
+        "mTertiary": "#660000",
         "mOnTertiary": "#fff9d5",
         "mError": "#cc4232",
         "mOnError": "#fff9d5",
         "mSurface": "#fff9d5",
         "mOnSurface": "#2a1f1d",
-        "mSurfaceVariant": "#ebdbb2",
+        "mSurfaceVariant": "#e6e1c4",
         "mOnSurfaceVariant": "#9b6c4a",
-        "mOutline": "#bdae93",
+        "mOutline": "#e6e1dc",
         "mShadow": "#e0dbb7",
-        "mHover": "#976678",
+        "mHover": "#660000",
         "mOnHover": "#fff9d5"
       }
     },
