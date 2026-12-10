@@ -2242,6 +2242,46 @@
       }
     },
     {
+      "name": "Gruvbox Hard",
+      "path": "Gruvbox Hard",
+      "dark": {
+        "mPrimary": "#83A598",
+        "mOnPrimary": "#1D2021",
+        "mSecondary": "#FE8019",
+        "mOnSecondary": "#1D2021",
+        "mTertiary": "#8EC07C",
+        "mOnTertiary": "#1D2021",
+        "mError": "#FB4934",
+        "mOnError": "#1D2021",
+        "mSurface": "#1D2021",
+        "mOnSurface": "#EBDBB2",
+        "mSurfaceVariant": "#282828",
+        "mOnSurfaceVariant": "#EBDBB2",
+        "mOutline": "#3C3836",
+        "mShadow": "#141617",
+        "mHover": "#B8BB26",
+        "mOnHover": "#1D2021"
+      },
+      "light": {
+        "mPrimary": "#076678",
+        "mOnPrimary": "#F9F5D7",
+        "mSecondary": "#AF3A03",
+        "mOnSecondary": "#F9F5D7",
+        "mTertiary": "#427B58",
+        "mOnTertiary": "#F9F5D7",
+        "mError": "#9D0006",
+        "mOnError": "#F9F5D7",
+        "mSurface": "#F9F5D7",
+        "mOnSurface": "#3C3836",
+        "mSurfaceVariant": "#EBDBB2",
+        "mOnSurfaceVariant": "#282828",
+        "mOutline": "#D5C4A1",
+        "mShadow": "#D5C4A1",
+        "mHover": "#79740E",
+        "mOnHover": "#F9F5D7"
+      }
+    },
+    {
       "name": "Gruvbox Material",
       "path": "Gruvbox Material",
       "dark": {
