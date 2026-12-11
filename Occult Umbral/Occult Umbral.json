@@ -14,7 +14,6 @@
     "surface_container": "#14141E",
     "on_surface_variant": "#F2EADF",
     "outline_variant": "#3A3A4A",
-    "shadow": "#000000",
     "hover": "#A83A3A",
     "on_hover": "#E4DED2",
     "terminal": {
@@ -60,7 +59,6 @@
     "surface_container": "#D2B48C",
     "on_surface_variant": "#0A0A12",
     "outline_variant": "#8B2E2E",
-    "shadow": "#000000",
     "hover": "#8B2E2E",
     "on_hover": "#FFF8F2",
     "terminal": {

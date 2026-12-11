@@ -53,7 +53,6 @@ variant has 16 color roles plus a `terminal` block. Every key is the name of the
     "surface_container": "#32302f",  // raised or inset surfaces
     "on_surface_variant": "#a89984",
     "outline_variant": "#504945",    // borders and dividers
-    "shadow": "#000000",
     "hover": "#a9b665",              // hover state
     "on_hover": "#282828",
 
@@ -87,7 +86,7 @@ releases automatically.
 
 **Colors are `#rrggbb`, exactly six hex digits.** No named colors, no shorthand, and **no alpha**: Noctalia drops a
 value it cannot parse and the role silently falls back to something else, so `#00000020` does not give you a
-translucent shadow, it gives you a broken one. CI rejects anything that is not six hex digits.
+translucent color, it gives you a broken one. CI rejects anything that is not six hex digits.
 
 Every `on_x` has to be legible on its `x`, and `on_surface_variant` on `surface_container`. That is the whole job of
 those pairs, and it is what reviewers look at first. CI measures each pair as a WCAG contrast ratio: below **2.0:1**

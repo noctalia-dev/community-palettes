@@ -41,14 +41,16 @@ function extractColors(variant) {
     ['mError', 'error'], ['mOnError', 'on_error'],
     ['mSurface', 'surface'], ['mOnSurface', 'on_surface'],
     ['mSurfaceVariant', 'surface_container'], ['mOnSurfaceVariant', 'on_surface_variant'],
-    ['mOutline', 'outline_variant'], ['mShadow', 'shadow'],
+    ['mOutline', 'outline_variant'], ['mShadow', null],
     ['mHover', 'hover'], ['mOnHover', 'on_hover']
   ];
 
   const result = {};
   for (const [registryKey, paletteKey] of colorKeys) {
-    if (variant[paletteKey]) {
-      result[registryKey] = variant[paletteKey];
+    // Palettes no longer carry a shadow; the v4 shell still expects one, and shadows are black.
+    const value = paletteKey === null ? '#000000' : variant[paletteKey];
+    if (value) {
+      result[registryKey] = value;
     }
   }
   return result;

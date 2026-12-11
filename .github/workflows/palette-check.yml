@@ -76,7 +76,6 @@ jobs:
           table["dark.surface_container"]="string"
           table["dark.on_surface_variant"]="string"
           table["dark.outline_variant"]="string"
-          table["dark.shadow"]="string"
           table["dark.hover"]="string"
           table["dark.on_hover"]="string"
 
@@ -122,7 +121,6 @@ jobs:
           table["light.surface_container"]="string"
           table["light.on_surface_variant"]="string"
           table["light.outline_variant"]="string"
-          table["light.shadow"]="string"
           table["light.hover"]="string"
           table["light.on_hover"]="string"
 
@@ -158,10 +156,10 @@ jobs:
           # emitted with its format 2 name when it is a format 1 name; the API
           # converts format 2 files back to format 1 for older Noctalia releases.
           cat >"$RUNNER_TEMP/unknown.jq" <<'UNKNOWN_JQ'
-          def mode_keys: ["primary","on_primary","secondary","on_secondary","tertiary","on_tertiary","error","on_error","surface","on_surface","surface_container","on_surface_variant","outline_variant","shadow","hover","on_hover","terminal"];
+          def mode_keys: ["primary","on_primary","secondary","on_secondary","tertiary","on_tertiary","error","on_error","surface","on_surface","surface_container","on_surface_variant","outline_variant","hover","on_hover","terminal"];
           def terminal_keys: ["normal","bright","foreground","background","selection_fg","selection_bg","cursor_text","cursor"];
           def ansi_keys: ["black","red","green","yellow","blue","magenta","cyan","white"];
-          def version1_names: {"mPrimary":"primary","mOnPrimary":"on_primary","mSecondary":"secondary","mOnSecondary":"on_secondary","mTertiary":"tertiary","mOnTertiary":"on_tertiary","mError":"error","mOnError":"on_error","mSurface":"surface","mOnSurface":"on_surface","mSurfaceVariant":"surface_container","mOnSurfaceVariant":"on_surface_variant","mOutline":"outline_variant","mShadow":"shadow","mHover":"hover","mOnHover":"on_hover","selectionFg":"selection_fg","selectionBg":"selection_bg","cursorText":"cursor_text"};
+          def version1_names: {"mPrimary":"primary","mOnPrimary":"on_primary","mSecondary":"secondary","mOnSecondary":"on_secondary","mTertiary":"tertiary","mOnTertiary":"on_tertiary","mError":"error","mOnError":"on_error","mSurface":"surface","mOnSurface":"on_surface","mSurfaceVariant":"surface_container","mOnSurfaceVariant":"on_surface_variant","mOutline":"outline_variant","mHover":"hover","mOnHover":"on_hover","selectionFg":"selection_fg","selectionBg":"selection_bg","cursorText":"cursor_text"};
           def unknown($obj; $allowed; $prefix): if ($obj | type) == "object" then (($obj | keys) - $allowed)[] | "\($prefix)\(.)\t\(version1_names[.] // "")" else empty end;
           . as $palette
           | unknown($palette; ["version", "base", "dark", "light"]; ""),
