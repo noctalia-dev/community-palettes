@@ -42,14 +42,14 @@
       "background":   "#1f1f1e",
       "selection_fg": "#1f1f1e",
       "selection_bg": "#F2ECE1",
-      "cursor_text":  "#1f1f1e",
-      "cursor":       "#D97757"
+      "cursor":       "#D97757",
+      "cursor_text":  "#1f1f1e"
     }
   },
   "light": {
     "primary":            "#C15F3C",
     "on_primary":         "#F0EEE6",
-    "secondary":          "#C99B85",
+    "secondary":          "#A96850",
     "on_secondary":       "#F0EEE6",
     "tertiary":           "#5E6F4A",
     "on_tertiary":        "#F0EEE6",
@@ -88,8 +88,8 @@
       "background":   "#F0EEE6",
       "selection_fg": "#F0EEE6",
       "selection_bg": "#261D1A",
-      "cursor_text":  "#F0EEE6",
-      "cursor":       "#C15F3C"
+      "cursor":       "#C15F3C",
+      "cursor_text":  "#F0EEE6"
     }
   }
 }
