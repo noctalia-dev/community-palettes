@@ -3322,6 +3322,46 @@
       }
     },
     {
+      "name": "Monet",
+      "path": "Monet",
+      "dark": {
+        "mPrimary": "#D97757",
+        "mOnPrimary": "#1f1f1e",
+        "mSecondary": "#A66650",
+        "mOnSecondary": "#1f1f1e",
+        "mTertiary": "#8A9A76",
+        "mOnTertiary": "#1f1f1e",
+        "mError": "#F28B82",
+        "mOnError": "#1f1f1e",
+        "mSurface": "#1f1f1e",
+        "mOnSurface": "#F2ECE1",
+        "mSurfaceVariant": "#30302E",
+        "mOnSurfaceVariant": "#D3BAA9",
+        "mOutline": "#8A8775",
+        "mShadow": "#000000",
+        "mHover": "#8A9A76",
+        "mOnHover": "#1B2117"
+      },
+      "light": {
+        "mPrimary": "#C15F3C",
+        "mOnPrimary": "#F0EEE6",
+        "mSecondary": "#A96850",
+        "mOnSecondary": "#F0EEE6",
+        "mTertiary": "#5E6F4A",
+        "mOnTertiary": "#F0EEE6",
+        "mError": "#D1574F",
+        "mOnError": "#F0EEE6",
+        "mSurface": "#F0EEE6",
+        "mOnSurface": "#261D1A",
+        "mSurfaceVariant": "#E0DCCC",
+        "mOnSurfaceVariant": "#6E5146",
+        "mOutline": "#8A8775",
+        "mShadow": "#000000",
+        "mHover": "#5E6F4A",
+        "mOnHover": "#F7F5EB"
+      }
+    },
+    {
       "name": "Monochrome",
       "path": "Monochrome",
       "dark": {
