@@ -3122,6 +3122,46 @@
       }
     },
     {
+      "name": "Loam Hard Forest",
+      "path": "Loam Hard Forest",
+      "dark": {
+        "mPrimary": "#8cb19a",
+        "mOnPrimary": "#14100c",
+        "mSecondary": "#9aa84f",
+        "mOnSecondary": "#14100c",
+        "mTertiary": "#7b9a9c",
+        "mOnTertiary": "#14100c",
+        "mError": "#d2654b",
+        "mOnError": "#14100c",
+        "mSurface": "#14100c",
+        "mOnSurface": "#fff4dc",
+        "mSurfaceVariant": "#211a14",
+        "mOnSurfaceVariant": "#d4bf98",
+        "mOutline": "#6b5640",
+        "mShadow": "#000000",
+        "mHover": "#8cb19a",
+        "mOnHover": "#14100c"
+      },
+      "light": {
+        "mPrimary": "#2e5a40",
+        "mOnPrimary": "#fbf4e4",
+        "mSecondary": "#3f4a10",
+        "mOnSecondary": "#fbf4e4",
+        "mTertiary": "#264a4c",
+        "mOnTertiary": "#fbf4e4",
+        "mError": "#7d2616",
+        "mOnError": "#fbf4e4",
+        "mSurface": "#fbf4e4",
+        "mOnSurface": "#1a120b",
+        "mSurfaceVariant": "#f3e7cf",
+        "mOnSurfaceVariant": "#473424",
+        "mOutline": "#bca070",
+        "mShadow": "#000000",
+        "mHover": "#2e5a40",
+        "mOnHover": "#fbf4e4"
+      }
+    },
+    {
       "name": "Macaron",
       "path": "Macaron",
       "dark": {
