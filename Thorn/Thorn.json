@@ -47,9 +47,9 @@
     }
   },
   "light": {
-    "primary": "#8DAE5A",
+    "primary": "#516F21",
     "on_primary": "#F9FDCE",
-    "secondary": "#516F21",
+    "secondary": "#718C5F",
     "on_secondary": "#F9FDCE",
     "tertiary": "#5D922E",
     "on_tertiary": "#F9FDCE",
@@ -58,9 +58,9 @@
     "surface": "#F9FDCE",
     "on_surface": "#66815A",
     "surface_container": "#EEF2BA",
-    "on_surface_variant": "#3D4A2B",
+    "on_surface_variant": "#66815A",
     "outline_variant": "#CCD0A1",
-    "hover": "#6E9948",
+    "hover": "#92AC3F",
     "on_hover": "#F9FDCE",
     "terminal": {
       "normal": {
