@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "base": "Red Beast",
+  "dark": {
+    "error": "#f38ba8",
+    "hover": "#e74e35",
+    "on_error": "#ff0000",
+    "on_hover": "#ffffff",
+    "on_primary": "#ffffff",
+    "on_secondary": "#242424",
+    "on_surface": "#ffffff",
+    "on_surface_variant": "#ee5a42",
+    "on_tertiary": "#ee5a42",
+    "outline_variant": "#565656",
+    "primary": "#ee5a42",
+    "secondary": "#c67fae",
+    "shadow": "#000000",
+    "surface": "#222222",
+    "surface_container": "#1f1f1f",
+    "terminal": {
+      "background": "#222222",
+      "bright": {
+        "black": "#1f1f1f",
+        "blue": "#FF7660",
+        "cyan": "#C0FFF5",
+        "green": "#c67fae",
+        "magenta": "#ECAFD8",
+        "red": "#FFABC3",
+        "white": "#FFFFFF",
+        "yellow": "#F2E65C"
+      },
+      "cursor": "#ee5a42",
+      "cursor_text": "#ffffff",
+      "foreground": "#ee5a42",
+      "normal": {
+        "black": "#FFFFFF",
+        "blue": "#ee5a42",
+        "cyan": "#94e2d5",
+        "green": "#c67fae",
+        "magenta": "#c67fae",
+        "red": "#f38ba8",
+        "white": "#ffffff",
+        "yellow": "#CCC039"
+      },
+      "selection_bg": "#ee5a42",
+      "selection_fg": "#ffffff"
+    },
+    "tertiary": "#97ffe5"
+  },
+  "light": {
+    "error": "#f38ba8",
+    "hover": "#e74e35",
+    "on_error": "#ff0000",
+    "on_hover": "#ffffff",
+    "on_primary": "#ffffff",
+    "on_secondary": "#242424",
+    "on_surface": "000000",
+    "on_surface_variant": "#ee5a42",
+    "on_tertiary": "#ee5a42",
+    "outline_variant": "#565656",
+    "primary": "#ee5a42",
+    "secondary": "#c67fae",
+    "shadow": "#000000",
+    "surface": "#FFFFFF",
+    "surface_container": "#f7f2f2",
+    "terminal": {
+      "background": "#FFFFFF",
+      "bright": {
+        "black": "#1f1f1f",
+        "blue": "#FF7660",
+        "cyan": "#C0FFF5",
+        "green": "#5CF281",
+        "magenta": "#ECAFD8",
+        "red": "#FFABC3",
+        "white": "#FFFFFF",
+        "yellow": "#F2E65C"
+      },
+      "cursor": "#ee5a42",
+      "cursor_text": "#ffffff",
+      "foreground": "000000",
+      "normal": {
+        "black": "#222222",
+        "blue": "#ee5a42",
+        "cyan": "#94e2d5",
+        "green": "#c67fae",
+        "magenta": "#c67fae",
+        "red": "#f38ba8",
+        "white": "#ffffff",
+        "yellow": "#CCC039"
+      },
+      "selection_bg": "#ee5a42",
+      "selection_fg": "#ffffff"
+    },
+    "tertiary": "#bd9e0d"
+  }
+}
