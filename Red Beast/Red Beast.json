@@ -19,7 +19,7 @@
     "terminal": {
       "background": "#222222",
       "bright": {
-        "black": "#1f1f1f",
+        "black": "#ffffff",
         "blue": "#FF7660",
         "cyan": "#C0FFF5",
         "green": "#c67fae",
@@ -32,7 +32,7 @@
       "cursor_text": "#ffffff",
       "foreground": "#ee5a42",
       "normal": {
-        "black": "#FFFFFF",
+        "black": "#ffffff",
         "blue": "#ee5a42",
         "cyan": "#94e2d5",
         "green": "#c67fae",
